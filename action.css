@@ -1,0 +1,197 @@
+/* 🔥 RESET */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: white;
+}
+
+/* 🔥 PAGE CONTAINER */
+.page-container {
+    padding: 90px 20px 40px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* 🎬 HEADING (LEFT) */
+.page-container h2 {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+/* 🎬 MOVIES GRID */
+.movies-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 10px 30px;
+}
+
+/* 🎬 MOVIE ITEM */
+.movie-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 🎬 CARD */
+.card {
+    width: 100%;
+    max-width: 260px;
+    background: #1e1e2f;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* 🎬 IMAGE */
+.card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+/* 🎬 TITLE */
+.card h3 {
+    margin: 10px 0 5px;
+}
+
+/* 🎬 RATING */
+.card p {
+    margin-bottom: 10px;
+    color: #ff4b2b;
+    font-weight: bold;
+}
+
+/* 📖 REVIEW SECTION */
+.review-section {
+    width: 100%;
+    max-width: 260px;
+    margin-top: 10px;
+}
+
+/* 📊 REVIEW COUNT */
+.review-count {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+/* 📦 REVIEW BOX */
+.review-box {
+    background: #2c2c3e;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* 📄 EACH REVIEW */
+.review-item {
+    border-bottom: 1px solid #444;
+    padding: 5px 0;
+}
+
+.review-item:last-child {
+    border-bottom: none;
+}
+
+/* 🔥 PERFECT CENTER DROPDOWN */
+.genre-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;  /* CENTER */
+    align-items: center;
+    margin-top: 40px;
+    gap: 10px;
+}
+
+/* DROPDOWN STYLE */
+.genre-section select {
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* LABEL STYLE */
+.genre-section label {
+    font-weight: bold;
+}
+
+/* 🎬 MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+}
+
+/* MODAL CONTENT */
+.modal-content {
+    background: #1e1e2f;
+    margin: 5% auto;
+    padding: 20px;
+    width: 50%;
+    border-radius: 10px;
+    color: white;
+}
+
+/* CLOSE BUTTON */
+.close {
+    float: right;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* 🔥 RESPONSIVE */
+@media (max-width: 900px) {
+    .movies-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .movies-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-links a,
+.nav-links button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 90px;         
+    height: 40px;         
+
+    padding: 0;           
+    font-size: 14px;
+
+    background: #ff4b2b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+
+    cursor: pointer;
+}
+
+/* HOVER */
+.nav-links a:hover,
+.nav-links button:hover {
+    background: #ff2e00;
+}

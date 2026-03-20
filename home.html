@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+    <link rel="stylesheet" href="navbar.css">
+
+<div class="navbar">
+    <div class="logo">🎬 MovieHub</div>
+    <div class="nav-links">
+        <button onclick="logout()">🚪Logout</button>
+    </div>
+</div>
+
+<!-- 🔍 Search Bar -->
+<div class="top-bar">
+    <input type="text" id="search" placeholder="Search movies...">
+</div>
+
+<div style="padding-left: 600px;">
+    <h1>TOP 5 RECOMMENDED MOVIES</h1>
+</div>
+
+<!-- 🎥 Movie Section -->
+<div class="movies-container" id="moviesContainer">
+    <!-- Cards will come from JS -->
+</div>
+
+<!-- 🎬 Movie Details Modal -->
+<div class="modal" id="movieModal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <h2 id="modalTitle"></h2>
+        <p><b>Language:</b> <span id="modalLang"></span></p>
+        <p><b>Cast:</b> <span id="modalCast"></span></p>
+        <p><b>Duration:</b> <span id="modalDuration"></span></p>
+        <p id="modalDesc"></p>
+
+        <h3>⭐ Reviews</h3>
+        <ul id="modalReviews"></ul>
+    </div>
+</div>
+
+<!-- 🎭 Genre Dropdown -->
+<div class="bottom-bar">
+    <label>Choose Genre:</label>
+    <select onchange="navigateGenre(this.value)">
+    <option value="">Select Genre</option>
+    <option value="action.html">Action</option>
+    <option value="comedy.html">Comedy</option>
+    <option value="horror.html">Horror</option>
+    <option value="romance.html">Romance</option>
+    <option value="scifi.html">Sci-Fi</option>
+</select>
+</div>
+
+<script src="home.js"></script>
+</body>
+</html>

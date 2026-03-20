@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+
+    <!-- ✅ ALL CSS LINKS SHOULD BE HERE -->
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="navbar.css">
+</head>
+
+<body>
+
+<!-- ✅ NAVBAR -->
+<div class="navbar">
+    <div class="logo">🎬 MovieHub</div>
+    <div class="nav-links">
+        <a href="login.html">🔐Login</a>
+        <a href="signup.html">✍️Signup</a>
+    </div>
+</div>
+
+<!-- ✅ LOGIN FORM -->
+<div class="container">
+    <h2>🎬 Welcome Back</h2>
+
+    <form id="loginForm">
+
+        <label>Email</label>
+        <input type="email" id="loginEmail" required>
+
+        <label>Password</label>
+        <input type="password" id="loginPassword" required>
+
+        <!-- 🔥 TWO LOGIN BUTTONS -->
+        <div class="btn-group">
+            <button type="button" onclick="login('CUSTOMER')">
+                Login as Customer
+            </button>
+<br><br>
+            <button type="button" onclick="login('ADMIN')">
+                Login as Admin
+            </button>
+        </div>
+
+        <div class="switch">
+            Don't have an account? <a href="signup.html">Signup</a>
+        </div>
+
+    </form>
+</div>
+
+<script src="login.js"></script>
+
+</body>
+</html>

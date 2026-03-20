@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Signup</title>
+    <link rel="stylesheet" href="signup.css">
+    <link rel="stylesheet" href="navbar.css">
+</head>
+<body>
+
+
+<!-- ✅ NAVBAR -->
+<div class="navbar">
+    <div class="logo">🎬 MovieHub</div>
+    <div class="nav-links">
+        <a href="login.html">🔐Login</a>
+        <a href="signup.html">✍️Signup</a>
+    </div>
+</div>
+
+<div class="container">
+    <h2>🎬 Create Account</h2>
+
+    <form id="signupForm">
+
+        <label>First Name</label>
+        <input type="text" id="firstname" required>
+
+        <label>Last Name</label>
+        <input type="text" id="lastname" required>
+
+        <label>Email</label>
+        <input type="email" id="email" required>
+
+        <label>Password</label>
+        <input type="password" id="password" required>
+
+        <label>Date of Birth</label>
+        <input type="date" id="dob" required>
+
+        <label>Age</label>
+        <input type="number" id="age" readonly>
+
+        <label>Phone</label>
+        <input type="text" id="phone" required>
+
+        <label>Address</label>
+        <textarea id="address" required></textarea>
+
+        <label>Gender</label>
+        <select id="gender" required>
+            <option value="">Select</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+        <!-- 🔥 TWO SIGNUP BUTTONS -->
+        <div class="btn-group">
+            <button type="button" onclick="signup('CUSTOMER')">
+                Signup as Customer
+            </button>
+<br><br>
+            <button type="button" onclick="signup('ADMIN')">
+                Signup as Admin
+            </button>
+        </div>
+
+        <div class="switch">
+            Already have an account? <a href="login.html">Login</a>
+        </div>
+
+    </form>
+</div>
+
+<script src="signup.js"></script>
+</body>
+</html>

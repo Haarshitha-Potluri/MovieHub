@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Action Movies</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="action.css">
+</head>
+
+<body>
+
+<!-- 🔥 NAVBAR -->
+<div class="navbar">
+    <div class="logo">🎬 MovieHub</div>
+    <div class="nav-links">
+        <a href="home.html">🏠Home</a>
+        <button onclick="logout()">🚪Logout</button>
+    </div>
+</div>
+
+<!-- 🔥 MAIN CONTENT -->
+<div class="page-container">
+
+        <h2 style="padding-left: 15px;">💥 Action Movies</h2>
+
+    <!-- 🎬 MOVIES -->
+    <div class="movies-container" id="moviesContainer"></div>
+
+    <!-- 🎯 GENRE DROPDOWN -->
+    
+<div class="genre-section">
+        <label>Select Genre:</label>
+        <select onchange="goToGenre(this.value)">
+            <option value="">Select</option>
+            <option value="action.html">Action</option>
+            <option value="comedy.html">Comedy</option>
+            <option value="horror.html">Horror</option>
+            <option value="romance.html">Romance</option>
+            <option value="scifi.html">Sci-Fi</option>
+        </select>
+    </div>
+</div>
+
+
+<!-- 🎬 MODAL -->
+<div class="modal" id="movieModal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <h2 id="modalTitle"></h2>
+        <p><b>Language:</b> <span id="modalLang"></span></p>
+        <p><b>Cast:</b> <span id="modalCast"></span></p>
+        <p><b>Duration:</b> <span id="modalDuration"></span></p>
+        <p id="modalDesc"></p>
+    </div>
+</div>
+
+<script src="action.js"></script>
+
+</body>
+</html>

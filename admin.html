@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+     <link rel="stylesheet" href="navbar.css">
+</head>
+<body>
+
+   
+
+<div class="navbar">
+    <div class="logo">🛠️ Admin Panel</div>
+    <div class="nav-links">
+        <button onclick="logout()">🚪Logout</button>
+    </div>
+</div>
+
+<h1>🎬 Admin Dashboard</h1>
+
+<div class="top-bar">
+    <button onclick="showAddMovie()">➕ Add Movie</button>
+    <button onclick="showAddReview()">✍️ Add Review</button>
+</div>
+
+<!-- ADD MOVIE FORM -->
+<div id="addMovieForm" class="form hidden">
+    <h3>Add Movie</h3>
+
+    <input type="text" id="title" placeholder="Title">
+    <input type="text" id="genre" placeholder="Genre">
+    <input type="text" id="language" placeholder="Language">
+    <input type="text" id="cast" placeholder="Cast">
+    <input type="text" id="duration" placeholder="Duration">
+    <input type="text" id="image" placeholder="Image URL">
+    <textarea id="description" placeholder="Description"></textarea>
+    <input type="number" id="rating" placeholder="Rating">
+
+    <button onclick="addMovie()">Save</button>
+    
+</div>
+
+<div id="addReviewForm" class="form hidden">
+    <h3>Add Review</h3>
+
+    <input type="text" id="reviewUser" placeholder="Username">
+
+    <select id="reviewMovieId">
+        <option value="">Select Movie</option>
+    </select>
+
+    <textarea id="reviewText" placeholder="Review"></textarea>
+
+    <input type="number" id="reviewRating" placeholder="Rating (1-5)">
+
+    <button onclick="addReview()">Save Review</button>
+</div>
+
+<!-- MOVIES DISPLAY -->
+<div id="moviesContainer"></div>
+
+<script src="admin.js"></script>
+</body>
+</html>
